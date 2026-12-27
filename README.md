@@ -54,24 +54,3 @@ Install **Expo Go** on the phone, make sure the phone and the PC are on the same
 
 The API address is in `src/api.js`. Google sign-in needs the Auth0 Client ID in `src/config.js`.
 
-## Screenshots
-
-| Welcome | Books | Details |
-|---|---|---|
-| ![](screenshots/01-welcome.png) | ![](screenshots/02-books.png) | ![](screenshots/03-details.png) |
-
-| Cart | My orders | Profile |
-|---|---|---|
-| ![](screenshots/04-cart.png) | ![](screenshots/05-my-orders.png) | ![](screenshots/06-profile.png) |
-
-| Seller: My books | Seller: Add a book | Seller: Orders received |
-|---|---|---|
-| ![](screenshots/07-seller-books.png) | ![](screenshots/08-add-book.png) | ![](screenshots/09-seller-orders.png) |
-
-| Seller: Register | Seller: Profile | Order sent |
-|---|---|---|
-| ![](screenshots/11-seller-register.png) | ![](screenshots/10-seller-profile.png) | ![](screenshots/12-order-sent.png) |
-
-## Author
-
-Manal Boutria, ENSTA, WAMD module, TD-TP 5.
